@@ -1,0 +1,254 @@
+[
+  {
+    "id": "1",
+    "title": "AI transforms healthcare",
+    "content": "Artificial intelligence is revolutionizing diagnostics and patient care...",
+    "source": "Tech Daily"
+  },
+  {
+    "id": "2",
+    "title": "Global markets rally",
+    "content": "Stock markets across the globe rallied today after positive economic data...",
+    "source": "Market Watch"
+  },
+  {
+    "id": "3",
+    "title": "Electric vehicles gain popularity",
+    "content": "Electric vehicles are seeing a surge in adoption as battery technology improves...",
+    "source": "Auto Trends"
+  },
+  {
+    "id": "4",
+    "title": "New space telescope launched",
+    "content": "Scientists celebrate the successful launch of a next-generation space telescope...",
+    "source": "Space News"
+  },
+  {
+    "id": "5",
+    "title": "Cybersecurity threats increase",
+    "content": "Organizations worldwide are facing a rise in sophisticated cyber attacks...",
+    "source": "Security Weekly"
+  },
+  {
+    "id": "6",
+    "title": "Breakthrough in renewable energy",
+    "content": "Researchers have developed a new method to store renewable energy efficiently...",
+    "source": "Green Tech"
+  },
+  {
+    "id": "7",
+    "title": "Remote work reshapes offices",
+    "content": "Companies are redesigning office spaces to adapt to hybrid work models...",
+    "source": "Business Insider"
+  },
+  {
+    "id": "8",
+    "title": "AI chatbots enhance customer service",
+    "content": "Businesses are adopting AI chatbots to improve customer support efficiency...",
+    "source": "Tech World"
+  },
+  {
+    "id": "9",
+    "title": "Climate change impacts agriculture",
+    "content": "Farmers are adjusting crop patterns due to changing climate conditions...",
+    "source": "Agri Today"
+  },
+  {
+    "id": "10",
+    "title": "Blockchain beyond cryptocurrency",
+    "content": "Blockchain technology is being used in supply chain and healthcare sectors...",
+    "source": "Future Tech"
+  },
+  {
+    "id": "11",
+    "title": "5G networks expand globally",
+    "content": "Telecom providers are accelerating the rollout of 5G infrastructure...",
+    "source": "Telecom News"
+  },
+  {
+    "id": "12",
+    "title": "Mental health awareness rises",
+    "content": "Public campaigns are increasing awareness about mental health issues...",
+    "source": "Health Journal"
+  },
+  {
+    "id": "13",
+    "title": "Smart cities on the rise",
+    "content": "Urban areas are integrating smart technologies to improve quality of life...",
+    "source": "Urban Tech"
+  },
+  {
+    "id": "14",
+    "title": "E-commerce reshapes retail",
+    "content": "Online shopping continues to change traditional retail business models...",
+    "source": "Retail Today"
+  },
+  {
+    "id": "15",
+    "title": "Advances in quantum computing",
+    "content": "Quantum computers are solving complex problems faster than ever...",
+    "source": "Science Daily"
+  },
+  {
+    "id": "16",
+    "title": "Online education expands access",
+    "content": "Digital learning platforms are reaching students across remote regions...",
+    "source": "Edu Tech"
+  },
+  {
+    "id": "17",
+    "title": "Social media trends evolve",
+    "content": "New content formats are changing how users engage on social platforms...",
+    "source": "Media Watch"
+  },
+  {
+    "id": "18",
+    "title": "AI improves fraud detection",
+    "content": "Financial institutions are using AI to identify fraudulent transactions...",
+    "source": "FinTech News"
+  },
+  {
+    "id": "19",
+    "title": "Wearable tech market grows",
+    "content": "Smartwatches and fitness trackers continue to gain consumer interest...",
+    "source": "Gadget Review"
+  },
+  {
+    "id": "20",
+    "title": "Autonomous vehicles tested",
+    "content": "Self-driving cars are being tested on public roads in major cities...",
+    "source": "Auto Tech"
+  },
+  {
+    "id": "21",
+    "title": "Digital payments surge",
+    "content": "Contactless and mobile payments are becoming the preferred option...",
+    "source": "Finance Today"
+  },
+  {
+    "id": "22",
+    "title": "Data privacy regulations tighten",
+    "content": "Governments introduce stricter rules to protect user data...",
+    "source": "Legal Tech"
+  },
+  {
+    "id": "23",
+    "title": "AI assists medical research",
+    "content": "Machine learning models help researchers discover new drugs faster...",
+    "source": "Medical Tech"
+  },
+  {
+    "id": "24",
+    "title": "Cloud computing adoption rises",
+    "content": "Businesses migrate infrastructure to cloud-based platforms...",
+    "source": "Cloud News"
+  },
+  {
+    "id": "25",
+    "title": "Robotics transform manufacturing",
+    "content": "Factories deploy robots to increase efficiency and safety...",
+    "source": "Industry Weekly"
+  },
+  {
+    "id": "26",
+    "title": "Sustainable fashion gains traction",
+    "content": "Brands are focusing on eco-friendly materials and ethical production...",
+    "source": "Fashion Forward"
+  },
+  {
+    "id": "27",
+    "title": "Virtual reality in gaming",
+    "content": "VR technology offers immersive gaming experiences...",
+    "source": "Game Zone"
+  },
+  {
+    "id": "28",
+    "title": "AI-powered language translation",
+    "content": "Real-time translation tools are breaking language barriers...",
+    "source": "AI Today"
+  },
+  {
+    "id": "29",
+    "title": "Smart home devices adoption",
+    "content": "Consumers are investing in smart lighting and security systems...",
+    "source": "Home Tech"
+  },
+  {
+    "id": "30",
+    "title": "Remote healthcare services grow",
+    "content": "Telemedicine platforms enable virtual doctor consultations...",
+    "source": "Health Tech"
+  },
+  {
+    "id": "31",
+    "title": "Big data drives decisions",
+    "content": "Organizations rely on analytics to guide strategic planning...",
+    "source": "Data Insights"
+  },
+  {
+    "id": "32",
+    "title": "AI in education personalization",
+    "content": "Adaptive learning systems tailor lessons to student needs...",
+    "source": "EdTech Review"
+  },
+  {
+    "id": "33",
+    "title": "Electric aviation research",
+    "content": "Startups explore electric-powered aircraft for short distances...",
+    "source": "Aviation News"
+  },
+  {
+    "id": "34",
+    "title": "Digital marketing trends shift",
+    "content": "Brands focus on influencer and short-form video marketing...",
+    "source": "Marketing Daily"
+  },
+  {
+    "id": "35",
+    "title": "AI boosts supply chain efficiency",
+    "content": "Predictive analytics help reduce delays and costs...",
+    "source": "Logistics Today"
+  },
+  {
+    "id": "36",
+    "title": "Biotechnology advances healthcare",
+    "content": "New biotech solutions enable personalized medicine...",
+    "source": "Bio Health"
+  },
+  {
+    "id": "37",
+    "title": "Green buildings increase",
+    "content": "Construction industry adopts sustainable building practices...",
+    "source": "Eco Build"
+  },
+  {
+    "id": "38",
+    "title": "AI-generated content rises",
+    "content": "Content creators use AI tools for writing and design...",
+    "source": "Creative Tech"
+  },
+  {
+    "id": "39",
+    "title": "Internet of Things expands",
+    "content": "Connected devices enable smarter monitoring and automation...",
+    "source": "IoT World"
+  },
+  {
+    "id": "40",
+    "title": "Digital banking innovation",
+    "content": "Banks introduce AI-driven services to improve user experience...",
+    "source": "Banking News"
+  },
+  {
+    "id": "41",
+    "title": "AI enhances image recognition",
+    "content": "Computer vision systems achieve higher accuracy rates...",
+    "source": "Vision Tech"
+  },
+  {
+    "id": "42",
+    "title": "Future of work skills",
+    "content": "Demand grows for digital and analytical skills in the workforce...",
+    "source": "Workplace Trends"
+  }
+]
